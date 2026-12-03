@@ -42,7 +42,7 @@ a {
   background: rgba(16, 16, 16, 0.96);
 }
 .brand-logo {
-  width: 92px;
+  width: 62px;
   height: 62px;
   object-fit: contain;
   background: #fff;
@@ -115,7 +115,7 @@ a {
   font-weight: 700;
 }
 .hero-logo {
-  width: min(100%, 150px);
+  width: min(100%, 380px);
   height: auto;
   object-fit: contain;
   border: 8px solid white;
@@ -169,8 +169,6 @@ a {
 .photo-frame img {
   width: 100%;
   height: auto;
-  aspect-ratio: 4/3;
-  object-fit: cover;
 }
 .caption {
   color: var(--muted);
@@ -292,11 +290,8 @@ summary:focus-visible {
 }
 @media (min-width: 576px) {
   .brand-logo {
-    width: 118px;
+    width: 76px;
     height: 76px;
-  }
-  .hero-logo {
-    width: min(100%, 220px);
   }
   .section-pad {
     padding: 5rem 0;
