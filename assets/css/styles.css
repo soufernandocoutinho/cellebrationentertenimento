@@ -263,6 +263,12 @@ summary:focus-visible {
   outline: 3px solid #bc4c00;
   outline-offset: 3px;
 }
+@media (max-width: 991.98px) {
+  .navbar-brand,
+  .navbar-nav {
+    margin-left: 10px !important;
+  }
+}
 @media (min-width: 576px) {
   .brand-logo {
     width: 118px;
