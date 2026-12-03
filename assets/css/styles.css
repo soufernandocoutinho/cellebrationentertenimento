@@ -266,7 +266,10 @@ summary:focus-visible {
 @media (max-width: 991.98px) {
   .navbar-brand,
   .navbar-nav {
-    margin-left: 10px !important;
+    margin-left: 16px !important;
+  }
+  .navbar-toggler {
+    margin-right: 16px;
   }
 }
 @media (min-width: 576px) {
