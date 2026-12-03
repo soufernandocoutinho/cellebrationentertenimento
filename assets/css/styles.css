@@ -48,6 +48,12 @@ a {
   background: #fff;
   border-radius: 0.5rem;
 }
+.navbar-title {
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
 .nav-link {
   color: #fff !important;
 }
@@ -103,6 +109,10 @@ a {
   color: #e3dfd8;
   max-width: 38rem;
   font-size: 1.1rem;
+}
+.coverage-note {
+  color: var(--gold);
+  font-weight: 700;
 }
 .hero-logo {
   width: min(100%, 150px);
@@ -267,6 +277,14 @@ summary:focus-visible {
   .navbar-brand,
   .navbar-nav {
     margin-left: 16px !important;
+  }
+  .navbar-brand {
+    margin-right: 8px;
+  }
+  .navbar-title {
+    max-width: 145px;
+    min-width: 0;
+    font-size: 0.85rem;
   }
   .navbar-toggler {
     margin-right: 16px;
